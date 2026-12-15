@@ -1,5 +1,36 @@
 [
     {
+        "id":  "nguyen2026dews",
+        "title":  "AI-Driven Early Warning Systems in Emergency Care: Implementing a Multi-Gradient Network for Real-Time Clinical Deterioration Prediction",
+        "authors":  [
+                        "Trong-Nghia Nguyen",
+                        "Soo-Hyung Kim",
+                        "Bo-Gun Kho",
+                        "Van-Thien Luong",
+                        "Hong-Hai Nguyen",
+                        "Van-Thong Huynh"
+                    ],
+        "venue":  "Journal of Medical Systems",
+        "type":  "Journal",
+        "year":  2026,
+        "volume":  "50",
+        "pages":  "170",
+        "doi":  "https://doi.org/10.1007/s10916-026-02498-8",
+        "pdf":  "",
+        "if":  8.8,
+        "jcr":  "SCIE",
+        "abstract":  "Early and reliable detection of patient deterioration remains a major challenge in hospital rapid response systems (RRS), where traditional manual monitoring and rule-based scores often result in missed or delayed alarms and suboptimal patient outcomes. In this investigation, we propose and implement the Deep Early Warning Score (DEWS), a hybrid deep learning system based on a Multi-Gradient Network (MGNet), directly integrated into the RRS workflow to support the Rapid Response Team (RRT). Our system is designed for real-time operation, continuously analyzing both static and temporal clinical data to predict deterioration risk and trigger timely interventions. We compared DEWS with traditional scores (MEWS and NEWS) and three deep learning models on a held-out test set of 6,859 patients, and compared missed critical alarm rates before and after deployment. For early deterioration detection (Stage I), MGNet had an AUROC of 0.895 (95% CI 0.876-0.913), a sensitivity of 0.82, and a positive predictive value (PPV) of 0.896. For actual clinical events (Stage II), its sensitivity was 0.61 and its PPV 0.501, compared with 0.034-0.112 for the other methods. After deployment, the mean missed critical alarm rate fell from about 26-29% to about 9-15%. DEWS shows potential to support earlier RRT activation with fewer false alarms, and calibrating its alert threshold for acute events and validating it across hospitals are the next steps toward routine clinical use.",
+        "keywords":  [
+                         "Machine Learning",
+                         "Rapid Response Team",
+                         "Clinical Deterioration",
+                         "Deep Learning",
+                         "Medical Emergency System",
+                         "AI-driven Early Warning System"
+                     ],
+        "highlighted":  false
+    },
+    {
         "id":  "do2026riskhgt",
         "title":  "Multi-Type Clinical Interaction Modeling for Identifying Factors Associated with Cardiovascular Disease in Obstructive Sleep Apnea via an Interpretable Heterogeneous Graph Transformer",
         "authors":  [
